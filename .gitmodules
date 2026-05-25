@@ -1,0 +1,6 @@
+[submodule "elective_allotment"]
+	path = elective_allotment
+	url = https://github.com/devraghu277/elective_allotment.git
+[submodule "timetable_scheduler"]
+	path = timetable_scheduler
+	url = https://github.com/manohar-125/timetable_schedular.git
